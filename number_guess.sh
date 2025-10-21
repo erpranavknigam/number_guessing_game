@@ -24,6 +24,8 @@ GUESSES=0
 
 echo "Guess the secret number between 1 and 1000:"
 
+
+# checking if guess is correct
 while true
 do
   read GUESS
