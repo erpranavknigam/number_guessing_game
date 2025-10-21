@@ -43,7 +43,7 @@ do
   else
     echo "You guessed it in $GUESSES tries. The secret number was $SECRET_NUMBER. Nice job!"
     
-    # update user data
+    # update user data (based on result)
     if [[ -z $USER_INFO ]]
     then
       UPDATE_USER=$($PSQL "UPDATE users SET games_played = 1, best_game = $GUESSES WHERE username='$USERNAME'")
